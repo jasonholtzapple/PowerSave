@@ -3,7 +3,7 @@
 <extension>
 	<name>PLUGIN_POWERSAVE</name>
 	<module>Plugins::PowerSave::Plugin</module>
-	<version>7.4.1</version>
+	<version>7.5.0</version>
 	<description>PLUGIN_POWERSAVE_DESC</description>
 	<creator>Jason Holtzapple</creator>
 	<email>jasonholtzapple@gmail.com</email>

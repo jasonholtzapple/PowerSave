@@ -59,7 +59,7 @@ use Slim::Utils::Log;
 use Slim::Utils::Prefs;
 
 use vars qw($VERSION);
-$VERSION = '7.4.1';
+$VERSION = '7.5.0';
 
 my $log = Slim::Utils::Log->addLogCategory(
 	{
