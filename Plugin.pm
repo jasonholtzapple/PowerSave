@@ -1,5 +1,7 @@
 # PowerSave by Jason Holtzapple (jasonholtzapple@gmail.com)
-# with contributions by Daniel Born
+# with contributions by
+# Daniel Born
+# https://github.com/mavit
 #
 # PowerSave will turn off a player after a specified amount of idle
 # time has elapsed. By default, idle time is defined as when a player
@@ -38,6 +40,10 @@
 # 0 = PowerSave on Pause or Stop (default)
 # 1 = PowerSave on Stop
 # 2 = PowerSave always
+#
+# plugin_PowerSave_enabled_for_shutdown
+# 0 = Do Not Send poweroff to player on LMS shutdown
+# 1 = Send poweroff to player on LMS shutdown
 
 use strict;
 
@@ -257,7 +263,7 @@ sub checkPowerSaveTimer {
 
 		$log->debug("PowerSave state info for client $client\nmode: @{[Slim::Buttons::Common::mode ($client)]}\nplaymode: @{[Slim::Player::Source::playmode ($client)]}\n");
 
-		if ((Slim::Buttons::Common::mode ($client) !~ /^OFF/)
+		if ((Slim::Buttons::Common::mode ($client) !~ /^off/i)
 			and ($myPrefs->client($client)->get('enabled'))) {
 		        my $curplaymode = Slim::Player::Source::playmode ($client);
 			if ($powerSaveTimers{$client}{playmode} ne $curplaymode) {
