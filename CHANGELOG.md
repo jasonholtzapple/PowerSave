@@ -4,7 +4,7 @@
 ### Added
 - (mavit) Add an option to switch players off as LMS shuts down
 ### Changed
-- (mavit) Set homepage URL to point to an alive website
+- (mavit) Set homepage URL to point to a live website
 ### Fixed
 - Player off detection should be case-insenstive
 

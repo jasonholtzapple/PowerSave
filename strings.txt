@@ -34,7 +34,7 @@ PLUGIN_POWERSAVE_PLAYMODE_3
 	EN	PowerSave Always
 
 PLUGIN_POWERSAVE_DESC
-	EN	Turns your player off after a set period - either inactivity or all the time. Turn PowerSave ON through the player menus or web interface to enable the plugin after installation.
+	EN	Turns your player off when idle or after a set period. Turn PowerSave ON through the player menus or web interface to enable the plugin after installation.
 
 PLUGIN_POWERSAVE_INTERVAL_1
 	EN	15 minutes
@@ -58,7 +58,7 @@ PLUGIN_POWERSAVE_ENABLE_FOR_SHUTDOWN
 	EN	PowerSave When LMS Shuts Down
 
 PLUGIN_POWERSAVE_ENABLE_FOR_SHUTDOWN_DESC
-	EN	Independently of the other options, turn your player off when LMS shuts down.
+	EN	Turn player off when LMS shuts down
 
 PLUGIN_POWERSAVE_WEBUI_ENABLED
 	EN	Enabled
